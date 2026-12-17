@@ -22,6 +22,13 @@ No jargon. No $100,000 income required. Every tactic below is written in plain l
   - [Day 3: The Total Money Makeover](#day-3-the-total-money-makeover)
   - [Day 4: I Will Teach You to Be Rich](#day-4-i-will-teach-you-to-be-rich)
   - [Day 5: The Psychology of Money](#day-5-the-psychology-of-money)
+  - [Day 6: The Simple Path to Wealth](#day-6-the-simple-path-to-wealth)
+  - [Day 7: The Millionaire Next Door](#day-7-the-millionaire-next-door)
+  - [Day 8: Profit First](#day-8-profit-first)
+  - [Day 9: Your Money or Your Life](#day-9-your-money-or-your-life)
+  - [Day 10: The $100 Startup](#day-10-the-100-startup)
+  - [Day 11: The Millionaire Fastlane](#day-11-the-millionaire-fastlane)
+  - [Day 12: Broke Millennial](#day-12-broke-millennial)
 
 ## The LLC Salary Trick
 
@@ -130,7 +137,7 @@ by Ramit Sethi, Dec 9, 2026. Complete, 6 of 6.
 
 ### Day 5: The Psychology of Money
 
-by Morgan Housel, Dec 10, 2026. In progress, 3 of 6 pieces delivered.
+by Morgan Housel, Dec 10, 2026. Complete, 6 of 6.
 
 1. Behavior beats knowledge
 2. Compounding needs time
@@ -138,6 +145,80 @@ by Morgan Housel, Dec 10, 2026. In progress, 3 of 6 pieces delivered.
 4. Wealth is what you don't see
 5. Freedom is the highest dividend money pays
 6. Know your enough
+
+### Day 6: The Simple Path to Wealth
+
+by JL Collins, Dec 11, 2026. Complete, 6 of 6.
+
+1. Spend less than you earn, the gap builds wealth
+2. Avoid debt, it eats your future income
+3. Invest the gap in a broad low cost index fund, do not pick stocks
+4. Build F-You Money, first one month of expenses
+5. Stay the course when the market drops, do not panic sell
+6. Financial independence number, 25 times annual expenses, the 4% rule
+
+### Day 7: The Millionaire Next Door
+
+by Thomas J. Stanley and William D. Danko, Dec 12, 2026. Complete, 6 of 6.
+
+1. Income is not wealth, net worth is what you keep
+2. Live well below your means, frugality builds wealth
+3. PAW vs UAW, measure net worth against age and income
+4. Allocate time, energy, and money efficiently
+5. Financial independence beats social status
+6. Target market opportunities and choose the right occupation, own a niche that pays
+
+### Day 8: Profit First
+
+by Mike Michalowicz, Dec 13, 2026. Complete, 6 of 6.
+
+1. Flip the formula, sales minus profit equals expenses, take profit first
+2. Use small plates, set allocation percentages and start profit at 1 percent if money is tight
+3. Serve sequentially, five accounts, profit owner pay and tax first, expenses last
+4. Remove temptation, keep profit and tax money out of easy reach at a second bank
+5. Quarterly profit distribution, take 50 percent out as reward, keep 50 percent as cushion
+6. Enforce a rhythm, allocate and pay bills twice a month on the 10th and 25th
+
+### Day 9: Your Money or Your Life
+
+by Vicki Robin and Joe Dominguez, Dec 14, 2026. Complete, 6 of 6.
+
+1. Money is life energy, know your real hourly wage
+2. Track every dollar in and out, being in the present
+3. Where is it all going, monthly tabulation by category
+4. Three questions, did it give fulfillment in proportion to life energy spent, is it in line with your values, how would it change if you did not need money
+5. Making life energy visible, wall chart of monthly income vs expenses
+6. Valuing your life energy, minimizing spending, get full value not deprivation
+
+### Day 10: The $100 Startup
+
+by Chris Guillebeau, Dec 15, 2026. Complete, 6 of 6.
+
+1. Convergence, a skill you have plus what people will pay for
+2. Freedom and value, sell what people really want, not just what you like making
+3. Skill transformation, sell the finished outcome from a skill you already have, not lessons about it
+4. One-page business plan, keep costs low and get the first sale as soon as possible
+5. Make a compelling offer, clear value, answer objections, guarantee or bonus, reason to buy now
+6. Launch and hustle, set a date, tell people directly, get first buyers, fix from real feedback
+
+### Day 11: The Millionaire Fastlane
+
+by MJ DeMarco, Dec 16, 2026. Complete, 6 of 6.
+
+1. Three roadmaps, sidewalk slowlane fastlane, wealth equals net profit plus asset value
+2. Five Fastlane commandments NECST, need entry control scale time, test every project against all five
+3. Producer vs consumer, switch teams, wealth flows from consumers to producers, sell a product instead of only trading hours
+4. Law of effection, impact many people or impact few people deeply, net profit equals units sold times unit profit
+5. Divorce wealth from time, build a money tree system that earns without your hours, software and content systems first
+6. Execution is king, ideas are worthless without execution, ship and let the market judge
+
+### Day 12: Broke Millennial
+
+by Erin Lowry, Dec 17, 2026. In progress, 3 of 6 pieces delivered.
+
+1. Your money story, habits learned early shape how you spend and save now
+2. Choose the budget style that fits your weakness, cash diet or track every penny, aim for 50/20/30
+3. Pick financial products that do not drain you, no fee bank and high yield savings for emergency money
 
 ---
 
